@@ -3,6 +3,8 @@
 ## /channel/list
 ### Get all channels.
 
+No parameters
+
 Response:
 * success:
 ```json
@@ -53,6 +55,38 @@ Response:
 ```json
 {
   "success": true
+}
+```
+* the channel does not exist:
+```json
+{
+  "error": "channel_not_found"
+}
+```
+* the user does not exist:
+```json
+{
+  "error": "user_not_found"
+}
+```
+
+## /channel/leave
+### Leave from a channel.
+
+Required parameters:
+- `channel`: uuid of the channel \[*string*, *uuid*]
+
+Response:
+* success:
+```json
+{
+  "success": true
+}
+```
+* the user is not in the channel:
+```json
+{
+  "success": "false"
 }
 ```
 * the channel does not exist:
