@@ -39,4 +39,31 @@ Response:
 {
   "error": "channel_not_found"
 }
+
+```
+
+## /channel/join
+### Join into a channel.
+
+Required parameters:
+- `channel`: uuid of the channel \[*string*, *uuid*]
+
+Response:
+* success:
+```json
+{
+  "success": true
+}
+```
+* the channel does not exist:
+```json
+{
+  "error": "channel_not_found"
+}
+```
+* the user does not exist:
+```json
+{
+  "error": "user_not_found"
+}
 ```
