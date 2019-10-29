@@ -101,3 +101,52 @@ Response:
   "error": "user_not_found"
 }
 ```
+
+## /message/send
+### Send a message.
+
+Required parameters:
+- `channel`: uuid of the channel \[*string*, *uuid*]
+- `message`: content of the message \[*string*]
+
+Response:
+* success:
+```json
+{
+  "success": true
+}
+```
+* the channel does not exist:
+```json
+{
+  "error": "channel_not_found"
+}
+```
+
+## /message/whisper
+### Whisper a message.
+
+Required parameters:
+- `channel`: uuid of the channel \[*string*, *uuid*]
+- `message`: content of the message \[*string*]
+- `target`: uuid of the target user \[*string*, *uuid*]
+
+Response:
+* success:
+```json
+{
+  "success": true
+}
+```
+* the channel does not exist:
+```json
+{
+  "error": "channel_not_found"
+}
+```
+* the user does not exist:
+```json
+{
+  "error": "user_not_found"
+}
+```
