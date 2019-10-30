@@ -129,7 +129,7 @@ Response:
 Required parameters:
 - `channel`: uuid of the channel \[*string*, *uuid*]
 - `message`: content of the message \[*string*]
-- `target`: uuid of the target user \[*string*, *uuid*]
+- `target`: name of the target user \[*string*]
 
 Response:
 * success:
@@ -147,6 +147,6 @@ Response:
 * the user does not exist:
 ```json
 {
-  "error": "user_not_found"
+  "error": "user_not_in_channel"
 }
 ```
