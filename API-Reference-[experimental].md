@@ -30,7 +30,6 @@ Response:
 {
   "users": [
     {
-      "uuid": "<uuid of the user [string, uuid]>",
       "name": "<name of the user [string]>"
     }
   ]
